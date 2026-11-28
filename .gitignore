@@ -17,6 +17,7 @@ meilisearch
 .claude
 mcp.json
 *.md
+*.json
 
 # User-specific stuff
 .idea/**/workspace.xml

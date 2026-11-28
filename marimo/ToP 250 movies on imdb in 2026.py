@@ -10,7 +10,7 @@ def _():
     import polars as pl
     import polars.selectors as cs
 
-    return (pl,)
+    return mo, pl
 
 
 @app.cell
@@ -67,8 +67,17 @@ def _(df):
     return
 
 
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    # Task 2
+    """)
+    return
+
+
 @app.cell
-def _():
+def _(so):
+    so
     return
 
 
