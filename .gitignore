@@ -18,6 +18,8 @@ meilisearch
 mcp.json
 *.md
 *.json
+Event_ID
+__marimo__
 
 # User-specific stuff
 .idea/**/workspace.xml
