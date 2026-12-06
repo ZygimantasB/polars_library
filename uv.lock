@@ -735,6 +735,28 @@ wheels = [
 ]
 
 [[package]]
+name = "evtx"
+version = "0.17.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/4c/a3/1cd48a37959f64acb117d50e17241be71b00789573f52ee577ad3cec235f/evtx-0.17.0.tar.gz", hash = "sha256:a1fd5761431df83f02e5a2135109e4089fc21d9801e6e9e5ae9bdf4c8b282857", size = 112552, upload-time = "2026-12-05T21:33:33.801Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/69/f3/e7f32d3fc444157c1e9bcd49dc9dd2c0a810c7f5cddd5af3de3e3ae3894d/evtx-0.17.0-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:68d6231f5b78f7f66e89a9eb6039f48102fb919c86e2be5b5d72ede72c6261ee", size = 2204618, upload-time = "2026-12-05T21:33:17.058Z" },
+    { url = "https://files.pythonhosted.org/packages/38/4c/8e5cc1f847c97c665fb23391c0f537a7a55e60ffe99aa3ec204ddbdad8f9/evtx-0.17.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:9426a29d5e877eb6aebb5cb1e7c45815eb2f4eec3f054472f4261a0857263ae0", size = 1127840, upload-time = "2026-12-05T21:33:18.479Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/d8/3cfbd8782005c44db903013db194b1b5a82a09af599f91de40da9aa87827/evtx-0.17.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:6d0e8ea30dc78fb78c3bc1db784ab4584094bb2e5207ca58129cc7d1cdffc959", size = 1077070, upload-time = "2026-12-05T21:33:19.639Z" },
+    { url = "https://files.pythonhosted.org/packages/9c/33/4d17680fca11b73f0e236ab2f620a6956c3fde5cf213ce152c67766d3485/evtx-0.17.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:d7009469c38c6e4a490a3cd1faecdd56ed51965169ad83e997214ed4876ee69e", size = 1274724, upload-time = "2026-12-05T21:33:20.88Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/9b/27718176acb8b32eb85ba8b70339cd4dd12a0459235f3a55b20b3bdeb40e/evtx-0.17.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:64ee655b3a9b4f25a038091c3a23265bd637aba8e2533a70d0eb52dcd8a75fb4", size = 1078045, upload-time = "2026-12-05T21:33:22.031Z" },
+    { url = "https://files.pythonhosted.org/packages/57/b7/4e0244537ba75c683462277edd2b3ce04758555c59b102a07abba5f7c7b3/evtx-0.17.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:9672bb7bd3e39bdd1f9eba2d6b610c725336336847c24463810806aa19efa7e9", size = 1129134, upload-time = "2026-12-05T21:33:22.993Z" },
+    { url = "https://files.pythonhosted.org/packages/04/02/88b840ba0be1ff735e3e0a59050410398f2b452b7a8090127a9d20995f97/evtx-0.17.0-cp310-abi3-win_amd64.whl", hash = "sha256:e200b7da08d59446eec135b0298f745a08ecd3ff97e3c7e06060dd4bb1323960", size = 971967, upload-time = "2026-12-05T21:33:24.284Z" },
+    { url = "https://files.pythonhosted.org/packages/49/f3/6db279ed9f698ac6e29812fdec509d983db939ff08ee5619a03a64c6e0a1/evtx-0.17.0-cp314-cp314t-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:221eef80c1d4a74faf465733d01e047d529189cf8b04f5880ba4612e5c1c06bf", size = 2198148, upload-time = "2026-12-05T21:33:25.555Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/ee/a9f84382613a49c7c1ff65767cb91b1ed3f9bd65d84e8f116c869d856df9/evtx-0.17.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:252a8d44a8c730c87cbfa30fb73d7b6146fb6d8d0b4b3b3e3bcb2608dfe4af7c", size = 1114247, upload-time = "2026-12-05T21:33:26.763Z" },
+    { url = "https://files.pythonhosted.org/packages/06/b4/e59bcb711eff1c3874cfa5d99689f20405ff095e189aa76c95fb7c5ca9d4/evtx-0.17.0-cp314-cp314t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:90a7abe33b715b00e8d85fb7d62f1ac085540efadd6596633c165acaabe0f7cf", size = 1068099, upload-time = "2026-12-05T21:33:27.919Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/4b/11b9ef3fb4446f4555d5bed9800febe59c12df0d35f2b3ed693c4eba4039/evtx-0.17.0-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:8c1cec163a34787461f0aed192da2119d4e164bb484f18f0778e2fba8c04022a", size = 1259992, upload-time = "2026-12-05T21:33:28.999Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/9f/d06ce5a101109956afac9656a36f6d844a2e486592667066a204f1183c6c/evtx-0.17.0-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:17427645c1ee934cddca12e80523a7d90cb01d03b0497758edf6108e1fed5f69", size = 1069317, upload-time = "2026-12-05T21:33:30.424Z" },
+    { url = "https://files.pythonhosted.org/packages/df/d3/a3acb55ca2da9052b49588ed2340a9456428bc8d6332ba0cfb989dda54cf/evtx-0.17.0-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:f0914f5d30e50cbcd1ebe314d4c05b6ad42fbb3689740e05edc24b9229df9dbf", size = 1120309, upload-time = "2026-12-05T21:33:31.731Z" },
+    { url = "https://files.pythonhosted.org/packages/30/b1/5615e341ed0b9459e0252d6389f4da5e506a2eff89e56d845a2de05ca8a2/evtx-0.17.0-cp314-cp314t-win_amd64.whl", hash = "sha256:8b14d47ac6401f7689375e016b7a389fec91202ae3dcd899d5dbb0c1a2d12d26", size = 961503, upload-time = "2026-12-05T21:33:32.796Z" },
+]
+
+[[package]]
 name = "executing"
 version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2388,6 +2410,7 @@ source = { virtual = "." }
 dependencies = [
     { name = "altair" },
     { name = "duckdb" },
+    { name = "evtx" },
     { name = "fastexcel" },
     { name = "hvplot" },
     { name = "marimo" },
@@ -2408,6 +2431,7 @@ dependencies = [
 requires-dist = [
     { name = "altair", specifier = ">=5.5.0" },
     { name = "duckdb", specifier = ">=1.5.2" },
+    { name = "evtx", specifier = ">=0.17.0" },
     { name = "fastexcel", specifier = ">=0.19.0" },
     { name = "hvplot", specifier = ">=0.12.1" },
     { name = "marimo", specifier = ">=0.24.0" },
@@ -3589,8 +3613,8 @@ name = "uvicorn"
 version = "0.55.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "click" },
-    { name = "h11" },
+    { name = "click", marker = "sys_platform != 'emscripten'" },
+    { name = "h11", marker = "sys_platform != 'emscripten'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz", hash = "sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c", size = 114540, upload-time = "2026-11-28T13:03:51.048Z" }
 wheels = [
